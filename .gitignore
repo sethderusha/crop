@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Model weights
+*.pt
+
+# Media files (inputs/outputs/cache are large/generated)
+media/input/*
+media/output/*
+media/cache/*
+
+# Keep folder structure if .gitkeep files are added
+!media/input/.gitkeep
+!media/output/.gitkeep
+!media/cache/.gitkeep

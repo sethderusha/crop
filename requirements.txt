@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+ffmpeg-python
+torch
+torchvision
+torchaudio
+fastapi
+uvicorn

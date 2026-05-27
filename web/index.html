@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoCrop Reels - Web Scrubber</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>AutoCrop Reels: Director Scrubber</h1>
+    <p class="muted">Read-only load until you click save. Keyboard-first controls for scrubbing.</p>
+
+    <section class="panel controls">
+      <div class="row row-align-end">
+        <label>Server video
+          <select id="videoSelect"></select>
+        </label>
+        <button id="loadProjectBtn" type="button">Load Project</button>
+      </div>
+      <div class="row">
+        <label>
+          Assign target ID at current frame
+          <input id="targetIdInput" type="number" placeholder="e.g. 7" />
+        </label>
+        <button id="assignTargetBtn" type="button">Set Target</button>
+        <button id="saveTimelineBtn" type="button">Save Timeline</button>
+        <button id="downloadTimelineBtn" type="button">Download Timeline JSON</button>
+      </div>
+      <div class="row">
+        <label>
+          Render output name
+          <input id="outputNameInput" type="text" value="final_reel.mp4" />
+        </label>
+        <button id="renderBtn" type="button">Render Video</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="video-wrap">
+        <video id="video"></video>
+        <canvas id="overlay"></canvas>
+      </div>
+      <div class="scrubber-wrap">
+        <input id="scrubber" type="range" min="0" max="0" value="0" step="1" />
+      </div>
+      <p id="status" class="status">No video loaded.</p>
+      <p class="muted">
+        Controls: <code>Space</code> play/pause, <code>Left</code>/<code>Right</code> step frame, click video to set manual anchor.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Timeline Keyframes</h2>
+      <pre id="timelineView">{}</pre>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
